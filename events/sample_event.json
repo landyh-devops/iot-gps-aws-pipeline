@@ -1,0 +1,18 @@
+[
+  {
+    "ident": "352093080000001",
+    "timestamp": 1767225600,
+    "position.latitude": -18.8792,
+    "position.longitude": 47.5079,
+    "position.speed": 42,
+    "position.direction": 180,
+    "battery.voltage": 4.1
+  },
+  {
+    "ident": "352093080000002",
+    "timestamp": 1767225660,
+    "position.latitude": 123.0,
+    "position.longitude": 47.5,
+    "position.speed": 10
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EcrireDansLaTableGPSUniquement",
+      "Effect": "Allow",
+      "Action": "dynamodb:PutItem",
+      "Resource": "arn:aws:dynamodb:eu-west-3:123456789012:table/gps-positions"
+    },
+    {
+      "Sid": "EcrireSesLogs",
+      "Effect": "Allow",
+      "Action": ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents"],
+      "Resource": "arn:aws:logs:eu-west-3:123456789012:log-group:/aws/lambda/gps-ingest:*"
+    }
+  ]
+}
